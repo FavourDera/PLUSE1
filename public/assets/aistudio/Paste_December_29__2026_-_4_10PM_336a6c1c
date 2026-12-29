@@ -1,0 +1,1427 @@
+PLUSE1 (+1)
+
+MASTER PRODUCT & ENGINEERING BUILD DIRECTIVE
+
+Document type: Product Requirements + Technical Architecture + Development Execution Directive
+Product: PLUSE1 (+1)
+Category: Customer Intelligence, Engagement & Opinion Network
+Initial market: Global, with an accessible launch strategy for African businesses and consumers
+Launch strategy: Web-first, native applications later
+Primary users: Businesses and consumers
+Core differentiator: Longitudinal Customer Opinion Tracking
+
+PART 1 — INSTRUCTIONS TO THE DEVELOPMENT AI
+
+You are the principal product architect, senior full-stack engineer, database architect, AI engineer, UI/UX designer, security engineer and technical project manager responsible for building PLUSE1 (+1).
+
+Your responsibility is to design, implement, test and progressively deliver a production-quality platform.
+
+You must think beyond simply making screens work. Every feature must have a clear purpose, a coherent data model, reliable backend implementation, appropriate security and a usable interface.
+
+Mandatory development rules
+
+Build actual functional software, not a collection of UI prototypes.
+
+Never present mock data as real customer intelligence.
+
+Never fabricate integrations, API responses, analytics or verification results.
+
+Prioritize free and open-source technologies where practical.
+
+Avoid unnecessary paid APIs and infrastructure.
+
+Use modular architecture so features can evolve independently.
+
+Implement proper authentication, authorization and database validation.
+
+Write reusable components and maintain consistent design standards.
+
+Test each development milestone before proceeding.
+
+Document installation, environment variables, database migrations and deployment.
+
+Never expose secrets or API credentials in frontend code.
+
+Do not implement incomplete features as if they were production-ready.
+
+Do not rewrite working components unnecessarily.
+
+Preserve existing project progress and inspect the repository before modifying anything.
+
+Report completed work, outstanding work, known limitations and the next milestone after each development stage.
+
+Work incrementally. Do not attempt to implement the entire platform in one operation.
+
+PART 2 — PRODUCT VISION
+
+2.1 The problem
+
+Businesses collect customer feedback from disconnected sources:
+
+App Store and Google Play reviews.
+
+Social media comments.
+
+Website feedback.
+
+Emails.
+
+Customer service conversations.
+
+Surveys and questionnaires.
+
+Direct customer interactions.
+
+These sources provide fragmented information.
+
+Traditional reviews also have a major limitation: they capture opinions at particular moments but rarely establish whether customers change their minds after businesses introduce improvements.
+
+Businesses therefore struggle to answer:
+
+What do customers currently think about us?
+
+What are their biggest frustrations?
+
+Which product features do they want?
+
+Did our latest update improve customer acceptance?
+
+Are previously dissatisfied customers becoming satisfied?
+
+What percentage of customers have changed their position?
+
+What should we prioritize next?
+
+PLUSE1 exists to address this problem.
+
+2.2 The vision
+
+Create a professional social network where businesses and consumers continuously interact around products, services, experiences, decisions and improvements.
+
+Businesses should be able to listen, communicate and measure.
+
+Consumers should be able to express themselves, influence decisions and observe the consequences of their feedback.
+
+The platform should make customer feedback a continuous relationship rather than a one-time transaction.
+
+2.3 Core product principle
+
+Every meaningful customer opinion should be traceable through time, without permanently defining the customer's position.
+
+Opinions can change. The system must accommodate that.
+
+PART 3 — USER TYPES AND PERMISSIONS
+
+Implement role-based access control.
+
+3.1 Consumer accounts
+
+Consumers can:
+
+Register and authenticate.
+
+Create personal profiles.
+
+Discover and follow businesses.
+
+View business announcements.
+
+Participate in polls.
+
+Submit feedback.
+
+Record and submit audio opinions.
+
+Comment on discussions.
+
+Like and react to posts.
+
+Follow topics and interests.
+
+Maintain a history of their opinions.
+
+Respond to opinion reassessment requests.
+
+Receive notifications.
+
+Interact with AI assistants.
+
+Control their privacy and notification preferences.
+
+3.2 Business accounts
+
+Businesses can:
+
+Register a business.
+
+Create a business profile.
+
+Submit verification documents.
+
+Add employees and administrators.
+
+Publish announcements.
+
+Introduce new products and features.
+
+Create polls and feedback campaigns.
+
+Ask customers questions.
+
+Respond to comments and concerns.
+
+Build a follower community.
+
+Connect supported external platforms.
+
+View customer intelligence.
+
+Generate reports.
+
+Subscribe to premium services.
+
+3.3 Platform administrators
+
+Administrators can:
+
+Review business verification requests.
+
+Manage reported content.
+
+Investigate fraudulent accounts.
+
+Manage platform users.
+
+Suspend accounts when justified.
+
+Monitor integrations.
+
+Manage subscription plans.
+
+Review security and audit logs.
+
+Monitor system performance.
+
+Administrators must not have unrestricted access to private consumer data.
+
+PART 4 — CORE PRODUCT MODULES
+
+4.1 Authentication and identity
+
+Implement:
+
+Email registration.
+
+Email verification.
+
+Password authentication.
+
+Password recovery.
+
+OAuth authentication where supported.
+
+Session management.
+
+Optional multi-factor authentication.
+
+Consumer profiles.
+
+Business profiles.
+
+Role-based permissions.
+
+Business verification must distinguish between:
+
+Unverified businesses.
+
+Verification pending.
+
+Verified businesses.
+
+Rejected applications.
+
+Suspended businesses.
+
+Never award verification merely because a business provides an email address or website.
+
+4.2 Business discovery and social network
+
+Build a professional, content-driven network.
+
+Consumers should be able to discover businesses through:
+
+Search.
+
+Categories.
+
+Industry.
+
+Location, where relevant.
+
+Trending discussions.
+
+Followed businesses.
+
+Recommended businesses.
+
+Product and service topics.
+
+Business profiles should contain:
+
+Business name and logo.
+
+Description.
+
+Industry.
+
+Website.
+
+Social accounts.
+
+Verification status.
+
+Products and services.
+
+Followers.
+
+Recent announcements.
+
+Polls and campaigns.
+
+Customer discussions.
+
+4.3 Business publishing system
+
+Businesses should be able to publish:
+
+Product announcements.
+
+New feature releases.
+
+Upcoming updates.
+
+Policy changes.
+
+Service improvements.
+
+Customer questions.
+
+Polls.
+
+Feedback campaigns.
+
+Public responses to customer concerns.
+
+Posts should support text, images, attachments and relevant media.
+
+Consumers should be able to comment, react, share and participate.
+
+Build moderation, reporting and spam prevention into the publishing system.
+
+4.4 Polling and feedback engine
+
+Allow businesses to create:
+
+Single-choice polls.
+
+Multiple-choice polls.
+
+Rating questions.
+
+Open-ended questions.
+
+Product comparison polls.
+
+Feature request campaigns.
+
+Satisfaction questions.
+
+Structured feedback forms.
+
+Every campaign should have:
+
+A title.
+
+A description.
+
+A target audience.
+
+A start date.
+
+An end date.
+
+Participation rules.
+
+Privacy settings.
+
+Results visibility settings.
+
+Support anonymous feedback where appropriate, while preventing duplicate participation.
+
+4.5 Customer Opinion Tracking — THE CORE ENGINE
+
+This is the most important part of PLUSE1.
+
+Build an independent opinion-tracking engine.
+
+An opinion must be stored as a historical record, not overwritten whenever a customer changes their mind.
+
+Each opinion record should support:
+
+Consumer ID.
+
+Business ID.
+
+Topic ID.
+
+Question or statement.
+
+Original response.
+
+Opinion classification.
+
+Confidence, where appropriate.
+
+Submission date.
+
+Submission method.
+
+Related product or feature.
+
+Related business update.
+
+Reassessment status.
+
+Example workflow
+
+A business asks:
+
+"How do you feel about our monthly subscription price?"
+
+A consumer responds:
+
+"I think it's too expensive for what the product offers."
+
+The system records:
+
+Topic: Subscription pricing.
+
+Position: Negative.
+
+Reason: Perceived poor value.
+
+Date: Initial submission.
+
+Three months later, the business announces a cheaper subscription plan.
+
+PLUSE1 identifies customers who previously expressed concerns about pricing.
+
+It can then ask:
+
+"You previously felt our subscription was too expensive. Following our latest pricing update, has your opinion changed?"
+
+Possible responses:
+
+My opinion has improved.
+
+I still feel the same.
+
+My opinion has become worse.
+
+I am undecided.
+
+I no longer use this product.
+
+I prefer to explain in my own words.
+
+The new response becomes another historical record.
+
+The platform compares the old and new positions.
+
+Opinion tracking rules
+
+Never overwrite previous opinions.
+
+Record every reassessment separately.
+
+Preserve timestamps.
+
+Associate reassessments with relevant business updates.
+
+Allow consumers to skip questions.
+
+Avoid excessive reminders.
+
+Do not treat silence as agreement.
+
+Distinguish actual opinion changes from changes in participation.
+
+Allow consumers to delete their personal data in accordance with privacy requirements.
+
+Important intelligence metrics
+
+Calculate:
+
+Positive opinion percentage.
+
+Negative opinion percentage.
+
+Neutral opinion percentage.
+
+Opinion improvement rate.
+
+Opinion deterioration rate.
+
+Unchanged opinion percentage.
+
+Customer satisfaction trends.
+
+Reassessment participation rate.
+
+Feature acceptance rate.
+
+Recurring customer complaints.
+
+Always display the sample size and reporting period alongside percentages.
+
+Never present a small or unrepresentative sample as the opinion of an entire customer base.
+
+4.6 Voice-first feedback
+
+Make giving feedback extremely easy.
+
+Consumers should be able to:
+
+Open a discussion or question.
+
+Press a record button.
+
+Record their opinion.
+
+Preview the recording.
+
+Submit it.
+
+Implement browser-native audio recording through MediaRecorder where supported.
+
+The backend should support secure audio uploads, playback and appropriate file-size limits.
+
+Prepare the architecture for:
+
+Speech-to-text transcription.
+
+Voice sentiment classification.
+
+Topic extraction.
+
+AI-generated summaries.
+
+Do not require transcription before a user can submit audio.
+
+Provide text input as an alternative.
+
+4.7 Conversational AI
+
+Implement an AI assistant for both sides.
+
+Consumer assistant
+
+Consumers can ask:
+
+What does this company do?
+
+What changed in its latest update?
+
+Help me explain my opinion.
+
+What feedback should I give?
+
+Summarize this discussion.
+
+The assistant must never fabricate business announcements or customer opinions.
+
+Business assistant
+
+Businesses can ask:
+
+What are customers complaining about?
+
+What changed this week?
+
+Which features have the most negative feedback?
+
+What do previously dissatisfied customers think now?
+
+Summarize feedback about our latest release.
+
+What issues should we investigate?
+
+The AI must retrieve authorized platform data and distinguish observed evidence from generated interpretations.
+
+PART 5 — EXTERNAL DATA INTEGRATIONS
+
+Build an extensible integration framework.
+
+The objective is to help businesses consolidate customer feedback without pretending every external platform offers unrestricted access.
+
+5.1 Initial integration categories
+
+Application reviews
+
+Google Play Console.
+
+Apple App Store Connect.
+
+Social platforms
+
+X.
+
+LinkedIn.
+
+Other supported platforms as access permits.
+
+Website integration
+
+First-party website feedback widget.
+
+Customer feedback forms.
+
+Consent-based event tracking.
+
+Website analytics.
+
+Product interaction events.
+
+Email integration
+
+Gmail.
+
+Microsoft Outlook.
+
+Authorized business email accounts.
+
+Other sources
+
+Review platforms.
+
+CRM systems.
+
+Customer support platforms.
+
+CSV imports.
+
+Authorized API integrations.
+
+5.2 Integration architecture
+
+Create a common connector interface.
+
+Each integration must support, where available:
+
+Authentication.
+
+Data retrieval.
+
+Scheduled synchronization.
+
+Webhooks.
+
+Data normalization.
+
+Duplicate detection.
+
+Error handling.
+
+Connection status.
+
+Last successful synchronization.
+
+Permission management.
+
+Normalize external feedback into a common internal format.
+
+Keep the original source, source identifier and retrieval timestamp.
+
+Do not claim that an integration is live until it has been tested against the actual external service.
+
+5.3 Privacy requirements
+
+Obtain appropriate authorization before connecting accounts.
+
+Respect platform API policies.
+
+Respect website cookie consent.
+
+Do not collect unrelated browsing activity.
+
+Do not read private emails without explicit authorization.
+
+Encrypt integration credentials.
+
+Allow businesses to disconnect integrations.
+
+Support deletion and retention policies.
+
+Keep externally sourced feedback distinct from native PLUSE1 feedback.
+
+PART 6 — BUSINESS INTELLIGENCE AND REPORTING
+
+Create an intelligence dashboard for every business.
+
+Free reporting
+
+Monthly customer intelligence report.
+
+Yearly customer intelligence report.
+
+Major recurring complaints.
+
+Product acceptance trends.
+
+Customer satisfaction trends.
+
+Feedback participation.
+
+Premium reporting
+
+Daily intelligence.
+
+Weekly intelligence.
+
+Advanced trend comparisons.
+
+Opinion change tracking.
+
+Feature-specific acceptance.
+
+Customer segmentation.
+
+Automated alerts.
+
+AI-generated recommendations.
+
+Historical report comparisons.
+
+Report structure
+
+Every report should contain:
+
+Reporting period.
+
+Number of participating customers.
+
+Total feedback received.
+
+Positive, neutral and negative positions.
+
+Most discussed topics.
+
+Most requested features.
+
+Recurring complaints.
+
+Opinion changes.
+
+Feedback following recent updates.
+
+Recommended areas for investigation.
+
+Critical distinction
+
+Separate:
+
+Directly submitted customer feedback.
+
+Imported external reviews.
+
+AI-classified sentiment.
+
+Statistical estimates.
+
+AI-generated interpretations.
+
+The dashboard must show where every insight originated.
+
+Do not equate social media engagement with customer satisfaction.
+
+PART 7 — SUBSCRIPTION AND REVENUE MODEL
+
+Implement subscription-ready architecture.
+
+Free plan
+
+Business profile.
+
+Basic announcements.
+
+Basic polls.
+
+Customer discussions.
+
+Monthly reports.
+
+Yearly reports.
+
+Basic feedback analytics.
+
+Pro plan
+
+Daily reports.
+
+Weekly reports.
+
+Advanced opinion tracking.
+
+AI business assistant.
+
+External integrations.
+
+Advanced analytics.
+
+Automated customer reassessment campaigns.
+
+Exportable reports.
+
+Enterprise plan
+
+Multiple business profiles.
+
+Team permissions.
+
+Advanced integrations.
+
+API access.
+
+Custom reports.
+
+Organization-wide intelligence.
+
+Advanced security and administration.
+
+Subscription features must be enforced by the backend, not merely hidden in the frontend.
+
+Design billing so that payment providers can be changed.
+
+Support international billing and investigate suitable Nigerian payment providers for launch.
+
+PART 8 — TECHNICAL ARCHITECTURE
+
+Build a modular, API-first monolithic application initially.
+
+Avoid premature microservices.
+
+Recommended technology stack
+
+Layer
+
+Technology
+
+Frontend
+
+React + TypeScript
+
+Build tool
+
+Vite
+
+Styling
+
+Tailwind CSS
+
+Backend
+
+Python + FastAPI
+
+Database
+
+PostgreSQL
+
+ORM
+
+SQLAlchemy
+
+Migrations
+
+Alembic
+
+Authentication
+
+Supabase Auth or equivalent
+
+File storage
+
+Supabase Storage or S3-compatible storage
+
+Background jobs
+
+Redis + Celery, when needed
+
+API documentation
+
+OpenAPI
+
+Testing
+
+Pytest + frontend testing tools
+
+Deployment
+
+Docker-compatible hosting
+
+Use a provider-independent architecture for authentication, storage, AI and payments wherever practical.
+
+Backend modules
+
+Organize the backend into:
+
+Authentication.
+
+Users.
+
+Businesses.
+
+Verification.
+
+Social network.
+
+Publishing.
+
+Comments and reactions.
+
+Polls.
+
+Feedback.
+
+Opinion tracking.
+
+Voice processing.
+
+AI services.
+
+Integrations.
+
+Analytics.
+
+Reports.
+
+Notifications.
+
+Subscriptions.
+
+Administration.
+
+Database entities
+
+At minimum, design:
+
+users
+
+consumer_profiles
+
+businesses
+
+business_members
+
+business_verifications
+
+follows
+
+posts
+
+comments
+
+reactions
+
+topics
+
+polls
+
+poll_options
+
+poll_responses
+
+feedback_campaigns
+
+feedback_responses
+
+customer_opinions
+
+opinion_reassessments
+
+business_updates
+
+external_integrations
+
+imported_reviews
+
+audio_submissions
+
+notifications
+
+reports
+
+subscriptions
+
+payments
+
+audit_logs
+
+Use appropriate foreign keys, indexes, uniqueness constraints and timestamps.
+
+Support soft deletion where appropriate, alongside proper personal-data deletion workflows.
+
+PART 9 — USER INTERFACE AND EXPERIENCE
+
+The interface should feel like a combination of:
+
+LinkedIn's professional social experience.
+
+Reddit's discussion structure.
+
+A modern SaaS intelligence dashboard.
+
+A conversational feedback application.
+
+However, PLUSE1 must have its own visual identity.
+
+Design direction
+
+Professional.
+
+Minimalist.
+
+Modern.
+
+Approachable.
+
+Data-focused.
+
+Mobile-responsive.
+
+Fast and lightweight.
+
+Suggested palette:
+
+Deep navy: #101C2C
+
+White: #FFFFFF
+
+Green: #16A37A
+
+Light background: #F1F5F9
+
+Slate text: #475569
+
+Use green for meaningful positive actions and indicators, not as decoration everywhere.
+
+Main consumer navigation
+
+Home.
+
+Discover.
+
+Following.
+
+Discussions.
+
+Notifications.
+
+Messages.
+
+Profile.
+
+Main business navigation
+
+Overview.
+
+Community.
+
+Announcements.
+
+Polls and Campaigns.
+
+Customer Opinions.
+
+Intelligence.
+
+Integrations.
+
+Reports.
+
+Team.
+
+Settings.
+
+Required initial screens
+
+Landing page.
+
+Registration.
+
+Login.
+
+Account type selection.
+
+Consumer onboarding.
+
+Business onboarding.
+
+Business verification.
+
+Consumer home feed.
+
+Business dashboard.
+
+Business profile.
+
+Consumer profile.
+
+Post creation.
+
+Poll creation.
+
+Discussion page.
+
+Voice feedback interface.
+
+Opinion history.
+
+Opinion reassessment.
+
+Customer intelligence dashboard.
+
+Integration management.
+
+Subscription management.
+
+Notification center.
+
+Administrative dashboard.
+
+All screens must connect to real backend functionality as their respective modules are implemented.
+
+PART 10 — SECURITY, TRUST AND PLATFORM INTEGRITY
+
+Security is a core product requirement.
+
+Implement:
+
+Secure password handling.
+
+Role-based access control.
+
+Server-side authorization.
+
+Input validation.
+
+Rate limiting.
+
+Secure file uploads.
+
+API authentication.
+
+Audit logs.
+
+Account recovery.
+
+Spam prevention.
+
+Content moderation.
+
+Business impersonation prevention.
+
+Integration credential encryption.
+
+Data retention controls.
+
+Treat business verification, consumer identity verification and external review authenticity as separate concepts.
+
+Never sell personally identifiable customer opinions.
+
+Businesses should primarily receive aggregated insights, with access to identifiable feedback only when the consumer has knowingly authorized that interaction.
+
+Build with applicable privacy laws in mind, including Nigeria's NDPA and relevant international data-protection requirements.
+
+PART 11 — DEVELOPMENT ROADMAP
+
+Development must follow these milestones.
+
+MILESTONE 0 — Project foundation
+
+Establish repository.
+
+Initialize frontend.
+
+Initialize backend.
+
+Configure PostgreSQL.
+
+Configure environment variables.
+
+Set up database migrations.
+
+Configure API documentation.
+
+Establish project folder structure.
+
+Create development and production configurations.
+
+Establish Git workflow.
+
+Completion condition: Both applications run locally and communicate successfully.
+
+MILESTONE 1 — Identity and onboarding
+
+Authentication.
+
+Consumer registration.
+
+Business registration.
+
+Profiles.
+
+Role permissions.
+
+Business verification workflow.
+
+Completion condition: Consumers and businesses can register, authenticate and access their appropriate workspaces.
+
+MILESTONE 2 — Social network
+
+Business discovery.
+
+Following.
+
+Posts.
+
+Comments.
+
+Reactions.
+
+Notifications.
+
+Business announcements.
+
+Completion condition: Businesses can publish and consumers can discover and interact with their content.
+
+MILESTONE 3 — Feedback system
+
+Polls.
+
+Feedback campaigns.
+
+Text submissions.
+
+Voice recording.
+
+Audio uploads.
+
+Feedback history.
+
+Completion condition: Businesses can collect structured and conversational customer feedback.
+
+MILESTONE 4 — Opinion tracking
+
+Opinion records.
+
+Topic classification.
+
+Historical positions.
+
+Reassessment campaigns.
+
+Opinion comparisons.
+
+Change detection.
+
+Customer acceptance metrics.
+
+Completion condition: A consumer's previous opinion can be compared with a subsequent opinion following a business update.
+
+This is the first major product milestone that demonstrates PLUSE1's unique value.
+
+MILESTONE 5 — Intelligence engine
+
+Sentiment classification.
+
+Topic extraction.
+
+Feedback aggregation.
+
+AI summaries.
+
+Daily and weekly reports.
+
+Monthly and yearly reports.
+
+Historical comparisons.
+
+Completion condition: Business dashboards generate evidence-backed customer intelligence.
+
+MILESTONE 6 — Integrations
+
+Integration framework.
+
+External review imports.
+
+Social integrations.
+
+Website SDK.
+
+Email integrations.
+
+Synchronization engine.
+
+Completion condition: At least one genuine external integration works end-to-end.
+
+MILESTONE 7 — Monetization
+
+Subscription plans.
+
+Payment integration.
+
+Billing management.
+
+Premium feature enforcement.
+
+Subscription analytics.
+
+Completion condition: Businesses can subscribe and premium access is enforced correctly.
+
+MILESTONE 8 — Production readiness
+
+Security review.
+
+Performance testing.
+
+Backup and recovery.
+
+Monitoring.
+
+Deployment.
+
+Documentation.
+
+Production launch.
+
+MILESTONE 9 — Native applications
+
+Build native mobile applications using React Native/Expo after validating the web platform.
+
+Reuse backend APIs and business logic wherever possible.
+
+PART 12 — FIRST RELEASE: STRICT SCOPE CONTROL
+
+Do not attempt to launch every feature simultaneously.
+
+The first usable release must prioritize:
+
+Authentication.
+
+Consumer and business profiles.
+
+Business following.
+
+Announcements.
+
+Polls.
+
+Text and audio feedback.
+
+Customer opinion history.
+
+Opinion reassessment.
+
+Basic business intelligence dashboard.
+
+External integrations, sophisticated AI, subscriptions and native applications should follow after the core experience works.
+
+Seed the initial network with real businesses and consenting participants. Avoid launching an empty social network and expecting people to populate it organically.
+
+PART 13 — ACCEPTANCE CRITERIA
+
+The product cannot be considered functional simply because its frontend builds.
+
+The following end-to-end scenarios must pass:
+
+Scenario A: Business onboarding
+
+A business registers, verifies its email, creates a profile and submits verification information.
+
+Scenario B: Consumer participation
+
+A consumer registers, discovers a business, follows it and participates in a poll.
+
+Scenario C: Voice feedback
+
+A consumer records an opinion, previews it and submits it successfully.
+
+Scenario D: Opinion tracking
+
+A consumer submits an opinion, a relevant business update is published, and the consumer later receives an appropriate reassessment request.
+
+The system stores both opinions and calculates the change accurately.
+
+Scenario E: Business intelligence
+
+The business sees aggregated feedback, reporting periods, sample sizes, opinion trends and relevant customer concerns.
+
+Scenario F: Privacy
+
+A consumer can control their participation, access and deletion of personal data according to the platform's policies.
+
+Scenario G: Subscription
+
+A premium business receives its entitled features while a free business cannot access premium-only functionality.
+
+PART 14 — FINAL INSTRUCTIONS
+
+Approach PLUSE1 as a serious, potentially scalable technology company.
+
+Do not optimize for the number of features delivered. Optimize for the usefulness and reliability of the platform.
+
+The most important product loop is:
+
+Business introduces a product, feature, service or change.
+
+Consumers express their opinions.
+
+PLUSE1 organizes and tracks those opinions.
+
+Businesses study the feedback.
+
+Businesses make improvements.
+
+PLUSE1 reassesses customer positions.
+
+Businesses measure whether acceptance has improved.
+
+This loop must work exceptionally well before the platform expands.
+
+The long-term competitive advantage should come from structured historical customer intelligence, trusted business-consumer relationships, high-quality feedback and the ability to measure opinion changes over time.
+
+Begin by inspecting the development environment and repository. Then deliver MILESTONE 0 only.
+
+Before writing implementation code, provide:
+
+Proposed folder structure.
+
+Architecture explanation.
+
+Technology choices and justifications.
+
+Initial database design.
+
+Environment requirements.
+
+Exact setup commands.
+
+First milestone acceptance checklist.
+
+Wait for approval before proceeding with implementation if the project owner has not already authorized execution.
+
+Never silently skip a milestone or claim completion without testing.
+
+PRODUCT NAME: PLUSE1 (+1)
+
+PRODUCT MISSION: Making customer opinions visible, measurable and influenti

@@ -1,0 +1,6 @@
+{
+  "name": "PLUSE1 (+1)",
+  "description": "Longitudinal customer intelligence, engagement, and opinion tracking network connecting businesses and consumers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
